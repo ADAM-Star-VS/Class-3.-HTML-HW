@@ -1,0 +1,20 @@
+#class_3{
+   color: red; 
+   text-align: center;
+   font-family: Arial, Helvetica, sans-serif;
+}
+
+#span_1{
+    font-size: 35px;
+    color: blue;
+    font-style: bold;
+}
+
+#right{
+text-align:right;
+}
+
+table{
+    border-collapse: collapse;
+    border-color: green;
+}
